@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">grantour.app</domain>
+        <domain includeSubdomains="true">service.grantour.app</domain>
+        <domain includeSubdomains="true">devservice.grantour.app</domain>
+    </domain-config>
+</network-security-config>

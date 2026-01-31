@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>238266175341-s1kb4u5mrn505c16mscecttvh8nvlvmi.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.238266175341-s1kb4u5mrn505c16mscecttvh8nvlvmi</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>238266175341-4dc8cgpn66gjk94mkjlu61d0qo0gc3dp.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBpzRNMeYi4gjKC4tr1w-i9HmUeBo82FZs</string>
+	<key>GCM_SENDER_ID</key>
+	<string>238266175341</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.grantour.app</string>
+	<key>PROJECT_ID</key>
+	<string>grantour-a523c</string>
+	<key>STORAGE_BUCKET</key>
+	<string>grantour-a523c.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:238266175341:ios:d94c9f4b49fe1e10eed464</string>
+</dict>
+</plist>

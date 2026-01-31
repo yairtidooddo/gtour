@@ -1,0 +1,306 @@
+[
+  {
+    "ciudad": "México",
+    "codigo_iata": "MEX"
+  },
+  {
+    "ciudad": "Mex",
+    "codigo_iata": "MEX"
+  },
+  {
+    "ciudad": "Tgz",
+    "codigo_iata": "TGZ"
+  },
+  {
+    "ciudad": "Vsa",
+    "codigo_iata": "VSA"
+  },
+  {
+    "ciudad": "Cancún",
+    "codigo_iata": "CUN"
+  },
+  {
+    "ciudad": "Cun",
+    "codigo_iata": "CUN"
+  },
+  {
+    "ciudad": "Monterrey",
+    "codigo_iata": "MTY"
+  },
+  {
+    "ciudad": "Guadalajara",
+    "codigo_iata": "GDL"
+  },
+  {
+    "ciudad": "Tokio",
+    "codigo_iata": "TYO"
+  },
+  {
+    "ciudad": "Madrid",
+    "codigo_iata": "MAD"
+  },
+  {
+    "ciudad": "Nueva York",
+    "codigo_iata": "NYC"
+  },
+  {
+    "ciudad": "Londres",
+    "codigo_iata": "LON"
+  },
+  {
+    "ciudad": "París",
+    "codigo_iata": "PAR"
+  },
+  {
+    "ciudad": "Paris",
+    "codigo_iata": "PAR"
+  },
+  {
+    "ciudad": "Roma",
+    "codigo_iata": "ROM"
+  },
+  {
+    "ciudad": "Buenos Aires",
+    "codigo_iata": "BUE"
+  },
+  {
+    "ciudad": "Santiago",
+    "codigo_iata": "SCL"
+  },
+  {
+    "ciudad": "Lima",
+    "codigo_iata": "LIM"
+  },
+  {
+    "ciudad": "Los Ángeles",
+    "codigo_iata": "LAX"
+  },
+  {
+    "ciudad": "Miami",
+    "codigo_iata": "MIA"
+  },
+  {
+    "ciudad": "Toronto",
+    "codigo_iata": "YTO"
+  },
+  {
+    "ciudad": "São Paulo",
+    "codigo_iata": "SAO"
+  },
+  {
+    "ciudad": "Bogotá",
+    "codigo_iata": "BOG"
+  },
+  {
+    "ciudad": "Berlin",
+    "codigo_iata": "BER"
+  },
+  {
+    "ciudad": "Ámsterdam",
+    "codigo_iata": "AMS"
+  },
+  {
+    "ciudad": "Estambul",
+    "codigo_iata": "IST"
+  },
+  {
+    "ciudad": "Dubái",
+    "codigo_iata": "DXB"
+  },
+  {
+    "ciudad": "Dubai",
+    "codigo_iata": "DXB"
+  },
+  {
+    "ciudad": "Bangkok",
+    "codigo_iata": "BKK"
+  },
+  {
+    "ciudad": "Chicago",
+    "codigo_iata": "CHI"
+  },
+  {
+    "ciudad": "San Francisco",
+    "codigo_iata": "SFO"
+  },
+  {
+    "ciudad": "Washington",
+    "codigo_iata": "WAS"
+  },
+  {
+    "ciudad": "Houston",
+    "codigo_iata": "HOU"
+  },
+  {
+    "ciudad": "Seattle",
+    "codigo_iata": "SEA"
+  },
+  {
+    "ciudad": "Las Vegas",
+    "codigo_iata": "LAS"
+  },
+  {
+    "ciudad": "Orlando",
+    "codigo_iata": "ORL"
+  },
+  {
+    "ciudad": "Barcelona",
+    "codigo_iata": "BCN"
+  },
+  {
+    "ciudad": "Frankfurt",
+    "codigo_iata": "FRA"
+  },
+  {
+    "ciudad": "Múnich",
+    "codigo_iata": "MUC"
+  },
+  {
+    "ciudad": "Zúrich",
+    "codigo_iata": "ZRH"
+  },
+  {
+    "ciudad": "Viena",
+    "codigo_iata": "VIE"
+  },
+  {
+    "ciudad": "Moscú",
+    "codigo_iata": "MOW"
+  },
+  {
+    "ciudad": "Pekín",
+    "codigo_iata": "BJS"
+  },
+  {
+    "ciudad": "Seúl",
+    "codigo_iata": "SEL"
+  },
+  {
+    "ciudad": "Shanghái",
+    "codigo_iata": "SHA"
+  },
+  {
+    "ciudad": "Hong Kong",
+    "codigo_iata": "HKG"
+  },
+  {
+    "ciudad": "Sídney",
+    "codigo_iata": "SYD"
+  },
+  {
+    "ciudad": "Melbourne",
+    "codigo_iata": "MEL"
+  },
+  {
+    "ciudad": "Auckland",
+    "codigo_iata": "AKL"
+  },
+  {
+    "ciudad": "El Cairo",
+    "codigo_iata": "CAI"
+  },
+  {
+    "ciudad": "Johannesburgo",
+    "codigo_iata": "JNB"
+  },
+  {
+    "ciudad": "Doha",
+    "codigo_iata": "DOH"
+  },
+  {
+    "ciudad": "Abu Dhabi",
+    "codigo_iata": "AUH"
+  },
+  {
+    "ciudad": "Delhi",
+    "codigo_iata": "DEL"
+  },
+  {
+    "ciudad": "Mumbai",
+    "codigo_iata": "BOM"
+  },
+  {
+    "ciudad": "Manila",
+    "codigo_iata": "MNL"
+  },
+  {
+    "ciudad": "Kuala Lumpur",
+    "codigo_iata": "KUL"
+  },
+  {
+    "ciudad": "Singapur",
+    "codigo_iata": "SIN"
+  },
+  {
+    "ciudad": "Montreal",
+    "codigo_iata": "YUL"
+  },
+  {
+    "ciudad": "Narita",
+    "codigo_iata": "NRT"
+  },
+  {
+    "ciudad": "Seúl",
+    "codigo_iata": "ICN"
+  },
+  {
+    "ciudad": "Phuket",
+    "codigo_iata": "HKT"
+  },
+  {
+    "ciudad": "Beijing",
+    "codigo_iata": "PEK"
+  },
+  {
+    "ciudad": "Nueva Dehi",
+    "codigo_iata": "DEL"
+  },
+  {
+    "ciudad": "New York",
+    "codigo_iata": "JFK"
+  },
+  {
+    "ciudad": "Vancouver",
+    "codigo_iata": "YVR"
+  },
+  {
+    "ciudad": "Calgary",
+    "codigo_iata": "YYC"
+  },
+  {
+    "ciudad": "Medellín",
+    "codigo_iata": "MDE"
+  },
+  {
+    "ciudad": "San José",
+    "codigo_iata": "SJO"
+  },
+  {
+    "ciudad": "Guatemala",
+    "codigo_iata": "GUA"
+  },
+  {
+    "ciudad": "Tel Aviv",
+    "codigo_iata": "TLV"
+  },
+  {
+    "ciudad": "Bucarest",
+    "codigo_iata": "OTP"
+  },
+  {
+    "ciudad": "Atenas",
+    "codigo_iata": "ATH"
+  },
+  {
+    "ciudad": "Sofia",
+    "codigo_iata": "SOF"
+  },
+  {
+    "ciudad": "Budapest",
+    "codigo_iata": "BUD"
+  },
+  {
+    "ciudad": "Venecia",
+    "codigo_iata": "VCE"
+  }
+]

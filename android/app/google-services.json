@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "238266175341",
+    "project_id": "grantour-a523c",
+    "storage_bucket": "grantour-a523c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238266175341:android:cbd32e3cb09d723aeed464",
+        "android_client_info": {
+          "package_name": "com.grantour.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "238266175341-4dc8cgpn66gjk94mkjlu61d0qo0gc3dp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grantour.app",
+            "certificate_hash": "2e17bad094e22ea1fd3d9403c70e34d9ac691585"
+          }
+        },
+        {
+          "client_id": "238266175341-fv9gj650r49lbfth42u3o4q04lk1o9s5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grantour.app",
+            "certificate_hash": "db32de7554e2696aa6f133146595fab64d0171de"
+          }
+        },
+        {
+          "client_id": "238266175341-gqf0k4kflrhslo4km16pfd4lhc8ckpbd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grantour.app",
+            "certificate_hash": "c88c457fe1e076eb95df2dff54e7461a2de4e6d8"
+          }
+        },
+        {
+          "client_id": "238266175341-omkdl6emk2mnnkaip3n8kabhg3fjhttn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwD2C7J4VXzucM_WQNTU-Rqa1108xFlzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "238266175341-71t4tnf91d0pcv37nblroemuiig3rauj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "238266175341-s1kb4u5mrn505c16mscecttvh8nvlvmi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.grantour.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

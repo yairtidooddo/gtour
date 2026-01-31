@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "57294161442",
+    "project_id": "gtour-fcdab",
+    "storage_bucket": "gtour-fcdab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57294161442:android:7dfa2cdaf60390ebceac7b",
+        "android_client_info": {
+          "package_name": "com.grantour.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "57294161442-0fdmkfqc4945mgdecnt2msqk0husbe49.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grantour.app",
+            "certificate_hash": "2e17bad094e22ea1fd3d9403c70e34d9ac691585"
+          }
+        },
+        {
+          "client_id": "57294161442-bt38nkmde8b9agq4isu2octu0cjmjn6q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcn_cDorHLnvcrhhhBsiYaEFRt2WnPWzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "57294161442-bt38nkmde8b9agq4isu2octu0cjmjn6q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "57294161442-3b3s9juums99g3rs2l952gai1cjljdl7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.grantour.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
